@@ -1,6 +1,6 @@
 # OS End-of-Life Report
 
-_Generated: 2026-12-16T04:06:12Z_
+_Generated: 2026-12-16T19:17:17Z_
 
 Full machine-readable data: [`eol_data.json`](eol_data.json). Regenerated on every scheduled run.
 
